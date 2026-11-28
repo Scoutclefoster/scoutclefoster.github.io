@@ -1,4 +1,4 @@
-# Fomo Fees & Referral Code JOIN2026: November 2026 Benchmark Hub
+# Fomo Fees & Referral Code JOIN2026: December 2026 Benchmark Hub
 
 > Published by Fomo Referral Guide ([fomoappreferral.com](https://fomoappreferral.com/)), which is run by the owner of referral code `JOIN2026` and earns Fomo's referral commission on it. Not affiliated with Fomo or FOMO Labs.
 
@@ -16,7 +16,7 @@ Static HTML & CSV tables for Fomo (`fomo.family`) spot fees, Solana small-trade 
 - **Interactive Calculator & Full Documentation:** [https://fomoappreferral.com/](https://fomoappreferral.com/) · [https://fomoappreferral.com/datasets/](https://fomoappreferral.com/datasets/)
 - **Hugging Face CSV Datasets:** [Fee Schedule](https://huggingface.co/datasets/maren-lindner/fomo-app-fee-schedule-2026) · [FAQ Dataset](https://huggingface.co/datasets/maren-lindner/fomo-app-referral-code-faq) · [DEX Fee Benchmark](https://huggingface.co/datasets/maren-lindner/dex-execution-fee-benchmarks-2026)
 - **Raw CSV Datasets:** [`fomo-fees-2026.csv`](./fomo-fees-2026.csv) · [`fomo-referral-benchmark-2026.csv`](./fomo-referral-benchmark-2026.csv)
-- **Last Checked Against Fomo Help Center:** 25 November 2026
+- **Last Checked Against Fomo Help Center:** 28 November 2026
 
 ## More from the guide
 
