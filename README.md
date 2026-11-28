@@ -28,4 +28,4 @@ Static HTML & CSV tables for Fomo (`fomo.family`) spot fees, Solana small-trade 
 - [Fomo on Solana](https://fomoappreferral.com/solana/): Gas covered by Fomo and the small-trade fee bands
 - [Fomo perps on Hyperliquid](https://fomoappreferral.com/perps/): 300+ markets, leverage caps and the fee stack; no referral discount or cashback
 - [Video walkthroughs](https://fomoappreferral.com/videos/): Eight short clips with transcripts
-- [Podcast](https://fomoappreferral.com/podcast/): Six short episodes with transcripts
+- [Podcast](https://fomoappreferral.com/podcast/): Seven short episodes with transcripts
